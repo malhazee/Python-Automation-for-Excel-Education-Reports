@@ -87,4 +87,4 @@ It will prompt for input file, output file, parts count, caps (single or list), 
 - Offer presets for common totals (e.g., 20, 25, 30) as ready commands.
 
 ## License
-Choose a license before publishing (e.g., MIT for permissive use, or a commercial EULA if selling directly).
+MIT for permissive use.
